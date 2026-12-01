@@ -2,6 +2,10 @@
 
 Go package for working with URIs in the `go-iiif` package (and friends).
 
+## Deprecation notice
+
+This package has been deprecated. Its functionality has been moved in to the [go-iiif/go-iiif/v8/uri](https://github.com/go-iiif/go-iiif) package.
+
 ## Documentation
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/go-iiif/go-iiif-uri.svg)](https://pkg.go.dev/github.com/go-iiif/go-iiif-uri)
